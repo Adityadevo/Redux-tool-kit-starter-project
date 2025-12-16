@@ -1,0 +1,36 @@
+{
+  "name": "create-next-tailwind-rtk",
+  "version": "0.1.0",
+  "description": "CLI to bootstrap a Next.js 14 + TypeScript + Tailwind CSS + Redux Toolkit starter project.",
+  "bin": {
+    "create-next-tailwind-rtk": "bin/create-next-tailwind-rtk.js"
+  },
+  "keywords": [
+    "nextjs",
+    "next",
+    "tailwind",
+    "redux",
+    "redux-toolkit",
+    "starter",
+    "template",
+    "typescript",
+    "cli"
+  ],
+  "author": "Adityadevo <https://github.com/Adityadevo>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Adityadevo/create-next-tailwind-rtk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Adityadevo/create-next-tailwind-rtk/issues"
+  },
+  "homepage": "https://github.com/Adityadevo/create-next-tailwind-rtk#readme",
+  "type": "module",
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "dependencies": {
+    "kolorist": "^1.8.0"
+  }
+}
